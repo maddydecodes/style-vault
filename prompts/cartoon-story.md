@@ -5,21 +5,44 @@ Best for: Family stories, cliffhangers.
 **Recipe file:** [styles/cartoon-story.md](../styles/cartoon-story.md) - give this text file of
 style rules to your agent first, so the style stays consistent.
 
-## The chain (same for every style)
+## The 5 steps (exactly as shown in the video)
 
-1. Copy this prompt + the recipe file above (free, from this GitHub).
-2. Paste both to your AI agent (Maddy's is Muse; any coding-capable agent works).
-3. The agent writes the Python code. You do not need to read it.
-4. Run the code (needs free Python + Pillow + ffmpeg - see
-   [HOW-TO-USE.md](../HOW-TO-USE.md)).
-5. The Short renders as a sharp 720x1280 MP4.
-6. Add voiceover + static subtitles, then post.
+1. **Get it free on GitHub.** Open this Style Vault and open a style's
+   prompt file (`prompts/`) and its recipe file (`styles/`). The recipe is
+   a simple text file of style rules: size, movement, pacing, where the
+   text goes.
+2. **Change the blanks in the prompt**, in plain English:
+   `[topic]` `[character]` `[goal]` `[colours]`. You are not stuck with
+   the example in the video. Blocky Game example: the hero running to a
+   flag becomes a **robot** running to **treasure**, topic **saving
+   money**, **night colours**. Same style, completely your content.
+3. **Paste the prompt + recipe into your AI agent chat.** Start with:
+   *"Give me runnable Python code, code only, no image, no GIF."* Any
+   coding-capable agent works.
+4. **Run the code.** Your agent writes the code; save it as a Python file
+   (for example `my_short.py`) and run it with free **Python + Pillow +
+   ffmpeg** (one-time setup in [HOW-TO-USE.md](../HOW-TO-USE.md)). The code renders
+   your Short as a sharp 720x1280 MP4. If it errors, paste the whole error
+   back to your agent and ask it to fix it. That loop is normal.
+5. **Update it later.** Pick another recipe from the Style Vault, or tell
+   your agent in plain English: *"Make it night, swap the character,
+   bigger text, faster timing, keep my recipe."* It updates the code, you
+   re-run it, and your new version renders. Re-running costs **no tokens,
+   no credits and no generation limit**. Tokens are only spent when your
+   agent writes or fixes code.
+
+Save your prompt and recipe as your blueprint, so next time you only swap
+the topic. Write once, update anytime, run forever.
+
+Swap example: [character] family -> two shopkeepers, [topic] secret message -> lost parcel, [colours] warm living room -> rainy evening.
 
 ## Exact prompt used in the video
 
 > Give me runnable Python code using Pillow and ffmpeg to make a 720x1280 vertical MP4 Short. Reply with code only, no image, no GIF. Follow the attached Style Vault recipe file exactly. Cartoon story Short: secret message cliffhanger
 
 ## Make it yours: copy and swap
+
+Change the blanks: `[topic]` `[character]` `[goal]` `[colours]`, in plain English, then paste prompt + recipe into your AI agent chat (step 3 above).
 
 > Give me runnable Python code using Pillow and ffmpeg to make a 720x1280 vertical MP4 Short. Reply with code only, no image, no GIF. Follow the attached Style Vault recipe file exactly. Cartoon story Short: [characters] in [room / setting], [secret or problem], cliffhanger ending. Proper characters with faces, hair, clothes and gestures, detailed background, dialogue bubbles on screen, end card asking part two?
 

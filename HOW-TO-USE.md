@@ -5,9 +5,7 @@ agent that can write code, and three free tools on your computer.
 
 ## The chain, in one line
 
-Copy prompt + recipe from this GitHub -> paste to your AI agent (Maddy's is
-Muse; any coding-capable agent works) -> agent writes code -> you run the
-code -> Short renders as an MP4 -> you post it.
+GitHub Style Vault prompt + recipe -> change the blanks [topic] [character] [goal] [colours] -> paste into your AI agent chat -> agent writes code -> save Python file and run it -> MP4 renders -> update in plain English and re-run, no tokens.
 
 ## Setup first (free, one time only)
 
@@ -58,32 +56,36 @@ second. If `python` is not found on a Mac, try `python3` in all three.
 If anything fails, copy the exact error message, paste it to your AI agent,
 and ask: "How do I fix this on Windows/Mac?" Then follow its steps.
 
-## Step by step, every Short
+## Step by step, every Short: the 5 steps
 
-1. Pick a style. Open its file in `prompts/` and its recipe in `styles/`.
-2. Copy the prompt. Swap the parts in [square brackets] for your topic.
-   Keep the first sentence exactly as it is: **"Give me runnable Python code
-   using Pillow and ffmpeg... Reply with code only, no image, no GIF."**
-   Without it, ChatGPT may give you a GIF instead of code. A GIF is low
-   quality, has no voice and is not reusable. Code gives a sharp vertical
-   MP4 you can re-run and control.
-3. Paste the recipe file contents and the prompt to your AI agent. The recipe
-   is just a text file of style rules; giving it first keeps the style
-   consistent. Maddy's agent is Muse; any coding-capable agent works.
-4. The agent writes the code. It will be long and complicated. That is fine:
-   you do not need to read or understand it. Save it as a `.py` file
-   (for example `my_short.py`) if your agent does not run it for you.
-5. Run the code: `python my_short.py` in the terminal, in the folder where
-   you saved it. It renders the Short frame by frame and produces an MP4.
-6. **If it errors:** copy the whole error message, paste it back to your
-   agent with "fix this error and give me the full corrected code", save the
-   new version, run again. Repeat until it runs. This loop is normal, even
-   for programmers.
-7. Watch the finished Short in full. If a part looks basic, say exactly which
-   part and ask for that part to be fixed. Do not accept a slideshow.
-8. Add your voiceover and clean, static subtitles that match your words
-   exactly. No flashing karaoke subtitles, no progress bar.
-9. Post it. For the next episode, swap the topic, run the same code again.
+1. **Get it free on GitHub.** Open this Style Vault and open a style's
+   prompt file (`prompts/`) and its recipe file (`styles/`). The recipe is
+   a simple text file of style rules: size, movement, pacing, where the
+   text goes.
+2. **Change the blanks in the prompt**, in plain English:
+   `[topic]` `[character]` `[goal]` `[colours]`. You are not stuck with
+   the example in the video. Blocky Game example: the hero running to a
+   flag becomes a **robot** running to **treasure**, topic **saving
+   money**, **night colours**. Same style, completely your content.
+3. **Paste the prompt + recipe into your AI agent chat.** Start with:
+   *"Give me runnable Python code, code only, no image, no GIF."* Any
+   coding-capable agent works.
+4. **Run the code.** Your agent writes the code; save it as a Python file
+   (for example `my_short.py`) and run it with free **Python + Pillow +
+   ffmpeg** (one-time setup in [HOW-TO-USE.md](HOW-TO-USE.md)). The code renders
+   your Short as a sharp 720x1280 MP4. If it errors, paste the whole error
+   back to your agent and ask it to fix it. That loop is normal.
+5. **Update it later.** Pick another recipe from the Style Vault, or tell
+   your agent in plain English: *"Make it night, swap the character,
+   bigger text, faster timing, keep my recipe."* It updates the code, you
+   re-run it, and your new version renders. Re-running costs **no tokens,
+   no credits and no generation limit**. Tokens are only spent when your
+   agent writes or fixes code.
+
+Save your prompt and recipe as your blueprint, so next time you only swap
+the topic. Write once, update anytime, run forever.
+
+Then watch the finished Short in full, add your voiceover, and post it. For the next episode, swap the topic and run the same code again.
 
 ## Write once, run forever
 
